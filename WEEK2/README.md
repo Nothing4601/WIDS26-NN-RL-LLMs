@@ -67,6 +67,12 @@ If you believe that 80% of the understanding comes from 20% of the studying (or 
 - It teaches you by **questioning you and making you think**, instead of just blandly explaining stuff.
 - So with just 20% of the studying (the basics / first principles), the algorithm and its concepts get **drilled into your head** (80% of the understanding). [believe me it works !]
 
+So, Go read the Primer.
+
+It is a 17 pages long pdf, but dont get scared by that.
+The actual content is not that much,its rather Easy. Trust me. 
+Just that the large font and large spacing pushed the page-numbers up a bit : )
+
 ---
 
 ## ⚠️ IMPORTANT
