@@ -1,16 +1,25 @@
 # Implementation README 💻
 
-We fill in the algorithm in this order:
+We fill in the algorithm in this order.
+
+Follow the order of files mentioned.
+And in each file, follow the order of functions mentioned.
+After implementation, run the following command under that function to check if your code is correct (your code is correct if it passes the testcases)
+
+After each file, run the file's underneath command to check if the file passes all the testcases
 
 > 💡 Tip: the docstring above each `# ===== YOUR CODE HERE =====` is your spec.
 > Quick lookup of all docstrings in one place: `neat/minimal-hints.md`
 > Run all commands from this `IMPLEMENTATION/` folder.
 
+
+
+
 ---
 
 ## 1. `neat/innovation.py`
 
-### `get_connection_innovation` + `new_generation` (done together)
+### `get_connection_innovation` + `new_generation` (tested together)
 
 ```bash
 ../.venv/bin/python -m pytest tests/test_core.py::TestConnectionInnovations -v
@@ -52,7 +61,7 @@ We fill in the algorithm in this order:
 
 ---
 
-## 3. `neat/mutation.py` (easiest first)
+## 3. `neat/mutation.py` 
 
 ### `mutate_weights`
 
@@ -104,7 +113,7 @@ We fill in the algorithm in this order:
 
 ## 5. `neat/species.py`
 
-### `shared_fitness` (the warm-up)
+### `shared_fitness` 
 
 ```bash
 ../.venv/bin/python -m pytest tests/test_species.py::TestSharedFitness -v
