@@ -9,7 +9,7 @@ After implementation, run the following command under that function to check if 
 After each file, run the file's underneath command to check if the file passes all the testcases
 
 > 💡 Tip: the docstring above each `# ===== YOUR CODE HERE =====` is your spec.
-> Quick lookup of all docstrings in one place: `neat/minimal-hints.md`
+>If you cant solve a fucntion, minimal-hints.md might contain some extra hints for some functions. Check it up there. Else, ask me.
 > Run all commands from this `IMPLEMENTATION/` folder.
 
 
@@ -44,6 +44,15 @@ After each file, run the file's underneath command to check if the file passes a
 ---
 
 ## 2. `neat/genome.py`
+
+```
+
+Guys before you attempt this file, I want you to know that both these functions use Graph Algorithms concepts. I have attached a readme for that too. You can read that and try to solve yourself.
+But if you still arent able to solve yourself, its completley ok. I myself didnt learn them in 1st year.
+I have attached the solutions for both these functions in solutions.md
+Please just copy-paste them.
+
+```
 
 ### `would_create_cycle`
 
