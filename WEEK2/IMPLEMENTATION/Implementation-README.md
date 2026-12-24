@@ -17,6 +17,10 @@ After each file, run the file's underneath command to check if the file passes a
 
 ---
 
+### 0. `neat/genes.py`
+
+### Read this file first. This contains how genes are implemented in the algorithm.
+
 ## 1. `neat/innovation.py`
 
 ### `get_connection_innovation` + `new_generation` (tested together)
