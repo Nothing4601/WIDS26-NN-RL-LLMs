@@ -5,6 +5,11 @@
 
 >(And please read the entire README before asking doubts )
 
+>Guys, all the Learning material including prompts and skills have been moved to LEARNING-MATERIAL/
+
+>And the coding part sits in IMPLEMENTATION/. 
+>This is the Learning-Materials README. After this, please visit the Implementation-README in /IMPLEMENTATION folder
+
 ---
 
 Right. Week 2. **Now we cook.** 🔥
@@ -130,3 +135,13 @@ Long tutor sessions can fill up a single chat. Nothing is lost if you save your 
    Press **Enter**. The tutor picks up from your next unasked question. ✅
 
 💡 **Still filling up too fast?** In step 2, attach only the **Must-answer Question Bank** and **Model Solutions**, and leave out the NEAT Primer.
+
+---
+
+## 🏁 Finished learning? Implement the algorithm!
+
+The time for reading is over — now we **code**. 💻⚡
+
+Head over to the **Implementation-README** inside the `IMPLEMENTATION/` folder.
+
+👉 **Go. Fast fast fast.** 🏃💨
